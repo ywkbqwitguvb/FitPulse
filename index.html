@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPulse - Transform Your Body. Track Your Progress.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSIjMDBGRjBGIi8+CjxwYXRoIGQ9Ik0xMCAxNkwxNiAxMEwyMiAxNlYyMEgxN0wxNCAyMkExIDIgMCAwIDEtMTQgMjAgTCAxMCAyMFoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-dumbbell"></i> FitPulse
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#app-preview">App</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-sun" id="theme-toggle"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Body. Track Your Progress.</h1>
+            <p class="hero-subtitle">Join thousands getting stronger every day</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num" data-target="10000">0</span>
+                    <span class="stat-label">Users</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-target="500000">0</span>
+                    <span class="stat-label">Calories Burned</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" data-target="2500">0</span>
+                    <span class="stat-label">Workouts</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+                <a href="#demo" class="btn btn-secondary">Watch Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Everything You Need to Crush Your Goals</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-dumbbell feature-icon"></i>
+                    <h3>Personalized Workout Plans</h3>
+                    <p>AI-generated plans based on your fitness level, goals, and schedule.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line feature-icon"></i>
+                    <h3>Progress Tracking</h3>
+                    <p>Track your lifts, cardio, and body metrics with detailed analytics.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-video feature-icon"></i>
+                    <h3>Video Workout Demos</h3>
+                    <p>Full-length guided workouts with form tips and modifications.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-apple-alt feature-icon"></i>
+                    <h3>Nutrition Guides</h3>
+                    <p>Meal plans, macros tracker, and recipe database for optimal fueling.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-robot feature-icon"></i>
+                    <h3>AI Coach</h3>
+                    <p>Smart recommendations and adjustments based on your performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2 class="section-title">Train Anytime, Anywhere</h2>
+            <div class="demo-video">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="demo-cta">
+                <a href="#" class="btn btn-primary">Try a Workout</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="pricing-toggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label">Yearly</span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price"><span class="currency">$</span>9<span class="period">/mo</span></div>
+                    <ul>
+                        <li>Workout Plans</li>
+                        <li>Progress Tracking</li>
+                        <li>Basic Nutrition</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Get Started</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price"><span class="currency">$</span>19<span class="period">/mo</span></div>
+                    <ul>
+                        <li>All Basic Features</li>
+                        <li>Video Workouts</li>
+                        <li>AI Coach</li>
+                        <li>Advanced Analytics</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Elite</h3>
+                    <div class="price"><span class="currency">$</span>29<span class="period">/mo</span></div>
+                    <ul>
+                        <li>All Pro Features</li>
+                        <li>Custom Coaching</li>
+                        <li>Priority Support</li>
+                        <li>Exclusive Content</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Real Results from Real People</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"FitPulse changed my life! Lost 25lbs in 3 months."</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="Sarah">
+                        <div>
+                            <h4>Sarah K.</h4>
+                            <span>3 months on FitPulse</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Best workout app ever. The AI coach is genius!"</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Mike">
+                        <div>
+                            <h4>Mike D.</h4>
+                            <span>6 months on FitPulse</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Tracking my PRs has never been easier. Highly recommend!"</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Lisa">
+                        <div>
+                            <h4>Lisa M.</h4>
+                            <span>2 months on FitPulse</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section id="app-preview" class="app-preview">
+        <div class="container">
+            <h2 class="section-title">Your Fitness Hub in Your Pocket</h2>
+            <div class="app-mockup">
+                <div class="phone-frame">
+                    <div class="screen active" data-screen="dashboard">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300" alt="Dashboard">
+                    </div>
+                    <div class="screen" data-screen="workout">
+                        <img src="https://images.unsplash.com/photo-1531091660787-d6bdfb13763f?w=300" alt="Workout">
+                    </div>
+                    <div class="screen" data-screen="stats">
+                        <img src="https://images.unsplash.com/photo-1534422140800-64606e5fdd01?w=300" alt="Stats">
+                    </div>
+                </div>
+                <div class="screen-nav">
+                    <button data-screen="dashboard"><i class="fas fa-home"></i></button>
+                    <button data-screen="workout"><i class="fas fa-dumbbell"></i></button>
+                    <button data-screen="stats"><i class="fas fa-chart-bar"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="cta">
+        <div class="container">
+            <h2>Start Your Fitness Journey Today</h2>
+            <p>Ready to transform? Join FitPulse now.</p>
+            <div class="cta-buttons">
+                <a href="#pricing" class="btn btn-primary">Get Started</a>
+                <a href="#" class="btn btn-secondary store"><i class="fab fa-apple"></i> Download App</a>
+                <a href="#" class="btn btn-secondary store"><i class="fab fa-google-play"></i> Google Play</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="nav-logo">
+                        <i class="fas fa-dumbbell"></i> FitPulse
+                    </div>
+                    <p>Transform your body, track your progress.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#features">Workouts</a></li>
+                        <li><a href="#demo">Demos</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <form>
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p>&copy; 2024 FitPulse. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
